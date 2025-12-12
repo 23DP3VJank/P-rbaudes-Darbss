@@ -1,0 +1,133 @@
+* {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ea96d9;
+}
+
+header {
+    display: flex;
+    background-color: #ffffff;
+    position: fixed;
+    width: 100%;
+    height: 57px;
+    align-items: center;
+    top: 0;
+    font-weight: 800;
+    border-bottom-style: solid;
+    border-bottom-color: #ffffff;
+    justify-content: center;
+
+}
+
+form {
+    font-family: 'Arial', sans-serif; 
+}
+
+form input[type="submit"] {
+    background-color: #000000; 
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+form input[type="submit"]:hover {
+    background-color: #25bd06; 
+}
+
+
+h3 {
+    margin-bottom: 15px;
+    margin-top: 40px;
+    text-align: center;   
+    width: 100%;          
+}
+
+ 
+nav {
+    display: flex;
+}
+
+nav a {
+    font-size: 20px;
+    color: #020402;
+    text-decoration: none;
+    padding: 20px 15px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #b4b4b4;
+}
+
+.hamburger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#kartites {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    flex-wrap: wrap;
+}
+
+.kartite1, .kartite2, .kartite3 {
+    background-color: #ffffff;
+    height: 300px;
+    width: 300px;
+    border-radius: 25px;
+    transition: 0.9s;
+}
+
+.kartite1:hover, .kartite2:hover, .kartite3:hover {
+    box-shadow: 0 0 20px #000000;
+}
+
+.ksaturs {
+    margin: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+@media (max-width: 750px) {
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        right: 0;
+        background-color: #3cffff;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px 0;
+        gap: 15px;
+    }
+    
+    nav.active {
+        display: flex;
+    }
+    
+    .hamburger {
+        display: block;
+        margin: 7px;
+    }
+    
+    a:hover {
+        background-color: #32c4e2;
+    }    
+}
+
+footer {
+    text-align: center;   
+    width: 100%;        
+}
